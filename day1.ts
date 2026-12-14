@@ -1,0 +1,5 @@
+console.log("Hello Tayyab") 
+console.log("I am Bs Computer Engineer")
+console.log(3+5)
+console.log("Name=", 2+3)
+console.log("name="+(4+5))
