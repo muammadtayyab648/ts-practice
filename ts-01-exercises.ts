@@ -1,6 +1,6 @@
-export {};
-const price=3500;
-const discountPercent=20;
-const discountAmount=price * discountPercent /100;
-const finalPrice = price - discountAmount;
-console.log(`Price: ${price} | Discount: ${discountAmount} | Final price: ${finalPrice}`);
+export{};
+const totalTestcase=40;
+const passedTestcase=34;
+const failedTestcase=totalTestcase-passedTestcase;
+const passRate=passedTestcase*100/totalTestcase;
+console.log(` TotalTestCases:${totalTestcase} | PassTestCases:${passedTestcase} | FailedTestcases: ${failedTestcase} | PassRate:${passRate}% `)
