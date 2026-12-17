@@ -15,4 +15,14 @@ else if(result==="empty"){
     empty++;
 }
 }
-console.log(`Total:${results.length} | Passed: ${passed} | Failed: ${failed} | Empty: ${empty}`)
+
+const executed=passed+failed
+const passRate=passed*100/executed
+
+if(passed>=90 && failed===0){
+    console.log(`Executed:${executed} | PassRate:${passRate}% | GO`)
+}
+else{
+    console.log(`Executed: ${executed} | PassRate: ${passRate} | NO GO`)
+}
+
