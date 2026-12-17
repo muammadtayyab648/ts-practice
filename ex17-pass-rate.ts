@@ -18,4 +18,5 @@ console.log(`Pass Rate: ${passRate(5,10).toFixed(1)}%`)
 console.log(`Pass Rate: ${passRate(10,10).toFixed(1)}%`)
 
 console.log(`Pass Rate: ${passRate(7.6,10).toFixed(1)}%`)
+
 console.log(`0 of 0 -> ${passRate(0, 0)}%`);
