@@ -7,7 +7,7 @@ console.log(`Access:${hasAccess(userRoles,"admin")}`)
 
 console.log(`Access:${hasAccess(userRoles,"Admin")}`)
 
-console.log(`Access:${hasAccess(userRoles,"viewer")}`)
+console.log(`Access:${hasAccess(userRoles,"Viewer")}`)
 
 console.log(`Access:${hasAccess(userRoles,"vieweR")}`)
 
