@@ -62,9 +62,10 @@ console.log(FilteredNum)
 
 /////find()
 
-
+/* 
 let result:number[]=[3,423,35,23,75,46,768,243];
 let FindNum=result.find(num=>{
     return num>2;
 });
 console.log(FindNum)
+ */
