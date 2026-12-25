@@ -1,0 +1,9 @@
+
+ {
+    "studentname":"Tayyab",
+    "studentAge":26,
+    "university":"comsats",
+    "department":"QA",
+    "isGraduated":true,
+    "skills":["ManualTesting","ApiTesting","SQL"]   
+ }
