@@ -1,0 +1,15 @@
+{
+    "ValidUser":{
+        "Email":"tayyab@gmail.com",
+        "Password":"tayyab12345"
+    },
+    "InvalidPassword":{
+        "Email":"tayyab@gmail.com",
+        "Password":"tayyab"
+
+    },
+    "InvalidEmail":{
+        "Email":"tayy@gmail.com",
+        "Password":"tayyab12345"
+    }
+}
